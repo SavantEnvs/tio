@@ -1,0 +1,11 @@
+-e
+-c
+196
+--hexadecimal
+0x30
+--script-run
+once
+--script
+print(1)
+-t
+/dev/ttyACM0

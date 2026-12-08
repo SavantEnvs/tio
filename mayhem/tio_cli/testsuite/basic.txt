@@ -1,0 +1,9 @@
+-b
+115200
+-d
+7
+-p
+odd
+-m
+INLCRNL,ODELBS
+/dev/ttyUSB0

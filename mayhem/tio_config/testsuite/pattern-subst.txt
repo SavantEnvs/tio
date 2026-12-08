@@ -1,0 +1,5 @@
+usb12
+[usb]
+pattern=usb([0-9]*)
+device=/dev/ttyUSB%m1%m1%m1%m0
+baudrate=9600

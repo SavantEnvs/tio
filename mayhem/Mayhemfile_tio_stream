@@ -1,0 +1,9 @@
+project: savantenvs/tio
+target: tio_stream
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tio_stream/testsuite
+cmds:
+  - cmd: /mayhem/tio_stream @@
+    afl: true
+    timeout: 5

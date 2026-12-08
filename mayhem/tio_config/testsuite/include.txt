@@ -1,0 +1,13 @@
+beta
+[include extra.conf]
+[default]
+baudrate=115200
+color=list
+[beta]
+device=/dev/ttyS1
+map=INLCRNL,ODELBS
+timestamp=true
+timestamp-format=iso8601
+log=true
+log-file=x.log
+hexadecimal=0x1F
